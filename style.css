@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #333;
+}
+input[type="number"] {
+    width: 300px;
+    padding: 8px;
+    margin: 20px 10px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#buttons {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 15px 40px;
+    font-size: 16px;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#add      { background-color: #F3FF84; }
+#subtract { background-color: #84F3FF; }
+#multiply { background-color: #FFCD84; }
+#divide   { background-color: #9084FF; }
+
+#result {
+    width: 400px;
+    padding: 10px;
+    margin-top: 20px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 16px;
+    text-align: center;
+    color: #555;
+}
